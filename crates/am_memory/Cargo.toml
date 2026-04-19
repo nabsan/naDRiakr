@@ -1,0 +1,14 @@
+[package]
+name = "am_memory"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+am_cluster = { path = "../am_cluster" }
+am_core = { path = "../am_core" }
+am_storage = { path = "../am_storage" }
+async-trait.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+tokio.workspace = true

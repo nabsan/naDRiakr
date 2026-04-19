@@ -1,0 +1,10 @@
+[package]
+name = "am_testkit"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+am_cluster = { path = "../am_cluster" }
+am_core = { path = "../am_core" }
+am_llm = { path = "../am_llm" }
+am_storage = { path = "../am_storage" }

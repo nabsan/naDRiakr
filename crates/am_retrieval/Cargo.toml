@@ -1,0 +1,9 @@
+[package]
+name = "am_retrieval"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+am_core = { path = "../am_core" }
+am_memory = { path = "../am_memory" }
+async-trait.workspace = true

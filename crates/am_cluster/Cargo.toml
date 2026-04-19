@@ -1,0 +1,13 @@
+[package]
+name = "am_cluster"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+am_core = { path = "../am_core" }
+am_storage = { path = "../am_storage" }
+async-trait.workspace = true
+blake3.workspace = true
+parking_lot.workspace = true
+ractor.workspace = true
+tokio.workspace = true

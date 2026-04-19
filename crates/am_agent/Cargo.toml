@@ -1,0 +1,11 @@
+[package]
+name = "am_agent"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+am_core = { path = "../am_core" }
+am_llm = { path = "../am_llm" }
+am_memory = { path = "../am_memory" }
+am_retrieval = { path = "../am_retrieval" }
+async-trait.workspace = true

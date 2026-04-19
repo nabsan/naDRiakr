@@ -1,0 +1,21 @@
+[package]
+name = "am_app"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = []
+rocksdb-backend = ["am_storage/rocksdb-backend"]
+
+[dependencies]
+am_agent = { path = "../am_agent" }
+am_cluster = { path = "../am_cluster" }
+am_core = { path = "../am_core" }
+am_llm = { path = "../am_llm" }
+am_memory = { path = "../am_memory" }
+am_storage = { path = "../am_storage" }
+axum.workspace = true
+serde.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

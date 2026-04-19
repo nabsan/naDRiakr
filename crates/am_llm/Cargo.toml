@@ -1,0 +1,12 @@
+[package]
+name = "am_llm"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+am_core = { path = "../am_core" }
+am_memory = { path = "../am_memory" }
+async-trait.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true

@@ -1,0 +1,15 @@
+[package]
+name = "am_storage"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = []
+rocksdb-backend = ["dep:rocksdb"]
+
+[dependencies]
+am_core = { path = "../am_core" }
+parking_lot.workspace = true
+rocksdb = { workspace = true, optional = true }
+serde.workspace = true
+serde_json.workspace = true

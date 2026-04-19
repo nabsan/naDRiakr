@@ -1,0 +1,9 @@
+/target
+/data
+
+# Local runtime logs
+*.log
+
+# Local environment files
+.env
+.env.*
